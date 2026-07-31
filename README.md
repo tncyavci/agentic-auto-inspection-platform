@@ -122,4 +122,4 @@ streamlit run dashboard/app.py
 
 ## 🛡️ License & Author
 
-Created by **Tuncay Avcı** for Forward-Deployed AI Engineering applications.
+Created by **Tuncay Avcı** 
