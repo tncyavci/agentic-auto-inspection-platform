@@ -1,0 +1,37 @@
+{
+  "report_id": "REP-2026-8841",
+  "vin": "WBA33AY090N123456",
+  "brand": "BMW",
+  "model": "320i",
+  "year": 2020,
+  "kilometers": 65000,
+  "fuel_type": "Benzin",
+  "transmission": "Otomatik",
+  "body_category": "Sedan",
+  "engine_displacement_cc": 1598,
+  "horsepower_hp": 170,
+  "color": "Beyaz",
+  "body_damage": {
+    "front_bumper": "Boyalı",
+    "rear_bumper": "Orjinal",
+    "bonnet": "Orjinal",
+    "roof": "Orjinal",
+    "left_front_fender": "Lokal Boyalı",
+    "right_front_fender": "Orjinal",
+    "left_front_door": "Orjinal",
+    "right_front_door": "Orjinal",
+    "left_rear_door": "Orjinal",
+    "right_rear_door": "Orjinal",
+    "left_rear_fender": "Orjinal",
+    "right_rear_fender": "Orjinal"
+  },
+  "engine_health": {
+    "engine_score": 94.5,
+    "oil_leak": false,
+    "coolant_leak": false,
+    "transmission_health_score": 96.0,
+    "brake_pad_wear_pct": 25.0
+  },
+  "inspector_notes": "Araç periyodik bakımları yetkili serviste yapılmıştır. Kaportada ezik/göçük bulunmamaktadır.",
+  "parsed_confidence_score": 0.95
+}

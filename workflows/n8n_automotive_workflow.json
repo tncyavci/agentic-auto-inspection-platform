@@ -1,0 +1,68 @@
+{
+  "name": "Automotive Agentic Inspection Pipeline",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "webhook/automotive-inspection",
+        "responseMode": "onReceived"
+      },
+      "name": "Inspection Document Webhook Trigger",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [250, 300]
+    },
+    {
+      "parameters": {
+        "url": "http://localhost:8000/api/v1/webhook/n8n",
+        "options": {},
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "report_id",
+              "value": "={{ $json.body.report_id }}"
+            },
+            {
+              "name": "vin",
+              "value": "={{ $json.body.vin }}"
+            },
+            {
+              "name": "brand",
+              "value": "={{ $json.body.brand }}"
+            },
+            {
+              "name": "model",
+              "value": "={{ $json.body.model }}"
+            },
+            {
+              "name": "year",
+              "value": "={{ $json.body.year }}"
+            },
+            {
+              "name": "kilometers",
+              "value": "={{ $json.body.kilometers }}"
+            }
+          ]
+        }
+      },
+      "name": "Call Agentic FastAPI Pipeline",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 3,
+      "position": [500, 300]
+    }
+  ],
+  "connections": {
+    "Inspection Document Webhook Trigger": {
+      "main": [
+        [
+          {
+            "node": "Call Agentic FastAPI Pipeline",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
